@@ -1,0 +1,97 @@
+```html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>DevBoard | Task Tracker</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0;font-family:Arial,sans-serif}
+body{
+  min-height:100vh;
+  background:linear-gradient(135deg,#6d28d9,#a78bfa,#ede9fe);
+  padding:40px 20px;
+  color:#272047;
+}
+.container{max-width:950px;margin:auto}
+header{display:flex;justify-content:space-between;align-items:center;margin-bottom:35px}
+h1{color:white;font-size:28px}
+header p{color:#eee;font-size:13px;margin-top:5px}
+button{
+  background:#fff;color:#6d28d9;border:0;
+  padding:11px 18px;border-radius:10px;
+  font-weight:bold;cursor:pointer
+}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:15px;margin-bottom:25px}
+.card,.tasks{
+  background:rgba(255,255,255,.92);
+  padding:22px;border-radius:16px;
+  box-shadow:0 8px 25px #4c1d9520
+}
+.card h2{font-size:27px;color:#6d28d9}
+.card p{color:#777;font-size:13px;margin-top:5px}
+.tasks h2{margin-bottom:18px;font-size:19px}
+.task{
+  display:flex;justify-content:space-between;
+  align-items:center;padding:15px 0;
+  border-bottom:1px solid #eee;gap:12px
+}
+.task:last-child{border:0}
+.task h3{font-size:15px}
+.task p{font-size:12px;color:#888;margin-top:5px}
+.tag{padding:6px 10px;border-radius:20px;font-size:11px}
+.done{background:#dcfce7;color:#15803d}
+.progress{background:#ede9fe;color:#6d28d9}
+.pending{background:#fef3c7;color:#b45309}
+@media(max-width:600px){
+ .stats{grid-template-columns:1fr}
+ header{align-items:flex-start;gap:15px}
+ .task{align-items:flex-start}
+}
+</style>
+</head>
+<body>
+<div class="container">
+
+<header>
+  <div>
+    <h1>⚡ DevBoard</h1>
+    <p>Your developer workspace, organized.</p>
+  </div>
+  <button onclick="alert('Add task feature coming soon!')">+ New Task</button>
+</header>
+
+<section class="stats">
+  <div class="card"><h2>12</h2><p>Total Tasks</p></div>
+  <div class="card"><h2>07</h2><p>Completed</p></div>
+  <div class="card"><h2>05</h2><p>In Progress</p></div>
+</section>
+
+<section class="tasks">
+  <h2>My Tasks</h2>
+
+  <div class="task">
+    <div><h3>Build REST API</h3><p>Backend · High Priority</p></div>
+    <span class="tag progress">In Progress</span>
+  </div>
+
+  <div class="task">
+    <div><h3>Fix Login Authentication</h3><p>Security · High Priority</p></div>
+    <span class="tag done">Completed</span>
+  </div>
+
+  <div class="task">
+    <div><h3>Update Dashboard UI</h3><p>Frontend · Medium Priority</p></div>
+    <span class="tag pending">Pending</span>
+  </div>
+
+  <div class="task">
+    <div><h3>Configure CI/CD Pipeline</h3><p>DevOps · High Priority</p></div>
+    <span class="tag progress">In Progress</span>
+  </div>
+
+</section>
+</div>
+</body>
+</html>
+```
